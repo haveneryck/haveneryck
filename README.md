@@ -87,7 +87,10 @@ interface gráfica, integração com banco de dados e Machine Learning.
 ### 🔍 Sistema de Detecção de Fraude Bancária — Machine Learning com Spring Boot
 Sistema inteligente de detecção de fraude em transações bancárias utilizando Machine Learning. Treina modelo com dados históricos e classifica novas transações como fraude ou não fraude em tempo real. Arquitetura com responsabilidade única: lógica de ML completamente isolada da camada Spring Boot.
 
-**Tech:** Java, Spring Boot, Weka 3.8.6, Algoritmo J48, Maven  
+### 🔍 Sistema de Detecção de Fraude Bancária — Machine Learning com Spring Boot + PostgreSQL
+Sistema inteligente de detecção de fraude em transações bancárias utilizando Machine Learning. Treina modelo com dados reais persistidos em PostgreSQL via Spring Data JPA, e classifica novas transações como fraude ou não fraude em tempo real. Arquitetura com responsabilidade única: lógica de ML isolada da camada de persistência e da camada Spring Boot.
+
+**Tech:** Java, Spring Boot, Spring Data JPA, PostgreSQL, Weka 3.8.6, Algoritmo J48, Maven  
 **[Ver projeto →](https://github.com/haveneryck/sistema-fraude-bancaria)**
 
 ### 🛒 Sistema de Gerenciamento de Produtos — API REST com Spring Boot
@@ -110,9 +113,6 @@ Aplicação de consulta meteorológica via terminal consumindo WeatherAPI. Imple
 
 ### 🎮 Batalha Naval em C
 Jogo completo com níveis de dificuldade, sistema de pontuação e lógica de fim de jogo. Demonstra domínio de algoritmos, estruturas de dados e lógica complexa.
-
-**Tech:** C, Algoritmos, Estruturas de Dados  
-**[Ver projeto →](https://github.com/haveneryck/batalha-naval-em-c)**
 
 ---
 
