@@ -84,9 +84,6 @@ interface gráfica, integração com banco de dados e Machine Learning.
 
 ## 📌 Projetos em Destaque
 
-### 🔍 Sistema de Detecção de Fraude Bancária — Machine Learning com Spring Boot
-Sistema inteligente de detecção de fraude em transações bancárias utilizando Machine Learning. Treina modelo com dados históricos e classifica novas transações como fraude ou não fraude em tempo real. Arquitetura com responsabilidade única: lógica de ML completamente isolada da camada Spring Boot.
-
 ### 🔍 Sistema de Detecção de Fraude Bancária — Machine Learning com Spring Boot + PostgreSQL
 Sistema inteligente de detecção de fraude em transações bancárias utilizando Machine Learning. Treina modelo com dados reais persistidos em PostgreSQL via Spring Data JPA, e classifica novas transações como fraude ou não fraude em tempo real. Arquitetura com responsabilidade única: lógica de ML isolada da camada de persistência e da camada Spring Boot.
 
