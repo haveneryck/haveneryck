@@ -1,31 +1,39 @@
 # 👋 Olá! Eu sou Vinícius Oliveira Brito
 
-💼 Atendente (3 anos) em transição para Desenvolvedor Java 🎓 Graduando em Engenharia de Software - Universidade Estácio de Sá
-☕ Desenvolvedor Java em formação | Portfólio com projetos CRUD, APIs REST, JavaFX e Machine Learning 🎯 Objetivo: Desenvolvedor Java Júnior 📍
-Montes Claros, MG
+📊 Em transição para a área de **Dados** | SQL, Power BI e Excel  
+🎓 Graduando em Engenharia de Software - Universidade Estácio de Sá  
+☕ Base em desenvolvimento com Java, Spring Boot e PostgreSQL  
+🎯 Objetivo: Assistente ou Analista de Dados Júnior  
+📍 Montes Claros, MG
 
 ---
 
 ## 👨‍💻 Sobre Mim
 
-Profissional com **3 anos de experiência** como Atendente no setor bancário, 
+Profissional com **mais de 4 anos de experiência** como Atendente na AeC, com atuação na recepção, 
 especializado em resolução de problemas complexos e relacionamento direto com 
 gerentes de clientes corporativos.
 
-Atualmente em **transição de carreira** para desenvolvimento de software, 
-combinando maturidade corporativa com sólida formação técnica em Java. 
-Portfólio com projetos demonstrando CRUD completo, consumo de APIs REST, 
-interface gráfica, integração com banco de dados e Machine Learning.
+Atualmente em **transição para a área de Dados**, com foco em SQL e Power BI.
+Minha base em programação com Java e PostgreSQL ajuda a entender o dado desde
+a origem: como ele é gravado, consultado, tratado e apresentado.
 
 **Diferenciais:**
 - ✅ Experiência com clientes corporativos de alto nível
 - ✅ Comunicação técnica refinada (tratativas com gerentes)
 - ✅ Resolução de problemas sob pressão
-- ✅ Portfólio de projetos práticos em Java
+- ✅ Portfólio com projetos de dados e de desenvolvimento
 
 ---
 
 ## 🧰 Tecnologias que utilizo
+
+### **Dados & BI**
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
+![DAX](https://img.shields.io/badge/DAX-B8860B?style=for-the-badge)
+![Power Query](https://img.shields.io/badge/Power_Query_M-217346?style=for-the-badge)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge)
 
 ### **Backend & Linguagens**
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
@@ -51,9 +59,10 @@ interface gráfica, integração com banco de dados e Machine Learning.
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
 ### **Conceitos & Práticas**
+- 📊 **Tratamento e análise de dados** (Power Query e DAX)
 - ☕ **POO** (Programação Orientada a Objetos)
 - 🌐 **Consumo de APIs REST** (HTTP Client, requisições GET)
-- 📊 **Parsing de JSON** (org.json)
+- 🧾 **Parsing de JSON** (org.json)
 - 🗃️ **JDBC** - Manipulação de banco de dados
 - 🏗️ **Padrão DAO**
 - 🔗 PreparedStatement e SQL Injection Prevention
@@ -69,6 +78,7 @@ interface gráfica, integração com banco de dados e Machine Learning.
 ## 📈 Jornada de Aprendizado
 
 ✅ **Concluído:**
+- Dashboard em Power BI, com tratamento em Power Query (M) e medidas em DAX
 - POO completa em Java
 - JDBC + SQLite (Sistema CRUD completo)
 - JavaFX (Interface gráfica)
@@ -84,8 +94,14 @@ interface gráfica, integração com banco de dados e Machine Learning.
 
 ## 📌 Projetos em Destaque
 
+### 📊 Dashboard de Vendas de Bikes — Power BI
+Dashboard com mais de 61 mil registros de venda, do tratamento da base às conclusões. A análise mostra que o crescimento de 38% em 2023, na comparação dos mesmos meses, não veio dos cinco maiores vendedores do ano anterior, que ficaram estáveis, e sim dos demais, que cresceram 113%.
+
+**Tech:** Power BI, Power Query (M), DAX, Figma  
+**[Ver projeto →](https://github.com/haveneryck/dashboard-vendas-bikes)**
+
 ### 🔍 Sistema de Detecção de Fraude Bancária — Machine Learning com Spring Boot + PostgreSQL
-Sistema inteligente de detecção de fraude em transações bancárias utilizando Machine Learning. Treina modelo com dados reais persistidos em PostgreSQL via Spring Data JPA, e classifica novas transações como fraude ou não fraude em tempo real. Arquitetura com responsabilidade única: lógica de ML isolada da camada de persistência e da camada Spring Boot.
+Sistema inteligente de detecção de fraude em transações bancárias utilizando Machine Learning. Treina o modelo com dados de exemplo persistidos em PostgreSQL via Spring Data JPA, e classifica novas transações como fraude ou não fraude em tempo real. Arquitetura com responsabilidade única: lógica de ML isolada da camada de persistência e da camada Spring Boot.
 
 **Tech:** Java, Spring Boot, Spring Data JPA, PostgreSQL, Weka 3.8.6, Algoritmo J48, Maven  
 **[Ver projeto →](https://github.com/haveneryck/sistema-fraude-bancaria)**
@@ -116,22 +132,23 @@ Jogo completo com níveis de dificuldade, sistema de pontuação e lógica de fi
 ## 💼 Experiência Profissional
 
 **Atendente** | AeC  
-*2022 - Presente (3 anos)*
+*2022 - Presente*
 
-Atendente responsável pelo gerenciamento e triagem de demandas críticas no setor bancário, atuando como ponto central de organização da equipe.
+**Atualmente, na recepção:**
+- 🎫 Análise de chamados: validação de cada solicitação, atendimento das procedentes e devolução das demais com o motivo da recusa
+- 📋 Controle em planilha dos crachás provisórios de colaboradores, visitantes e terceiros, emitidos a partir dos chamados
 
-- 📬 Triagem e distribuição de mais de 300 e-mails diários, priorizando casos críticos e otimizando o fluxo de trabalho da equipe
-- 👔 Atendimento direto a gerentes de clientes corporativos nos casos de maior complexidade, reduzindo o tempo de escalonamento
-- 🎯 Referência técnica da equipe para dúvidas sobre tratativas, garantindo padronização e qualidade nas respostas
-- 🔍 Análise e diagnóstico de problemas complexos, liberando a equipe para atuar em maior volume de demandas simultâneas
+**Anteriormente, no atendimento:**
+- 📬 Triagem e distribuição de mais de 300 e-mails diários, com prioridade para casos críticos
+- 👔 Atendimento direto a gerentes de clientes corporativos em casos de maior complexidade
 
-**Habilidades desenvolvidas:** Comunicação técnica refinada com clientes corporativos de alto nível, gestão de prioridades sob pressão, trabalho em equipe multidisciplinar, análise de causas raiz.
+**Habilidades desenvolvidas:** organização e registro de informações, gestão de prioridades e comunicação com diferentes públicos.
 
 ---
 
 ## 📬 Vamos Conversar?
 
-Estou aberto a oportunidades como **Desenvolvedor Java Júnior** ou **Estágio em Programação**.
+Estou aberto a oportunidades como **Assistente de Dados**, **Analista de Dados Júnior** ou **Estágio em Dados**.
 
 - 💼 **LinkedIn:** [linkedin.com/in/haveneryck](https://linkedin.com/in/haveneryck)
 - 📧 **Email:** haveneryck@gmail.com
